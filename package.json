@@ -1,0 +1,10 @@
+{
+  "name": "jules-e2e-monorepo",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "test:e2e": "npm test --workspace=@jules-e2e/tests"
+  }
+}
