@@ -1,10 +1,14 @@
 {
-  "name": "jules-e2e-monorepo",
+  "name": "js-monorepo",
   "private": true,
   "workspaces": [
     "packages/*"
   ],
   "scripts": {
-    "test:e2e": "npm test --workspace=@jules-e2e/tests"
+    "test:e2e": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "prettier": "^3.6.2"
   }
 }
